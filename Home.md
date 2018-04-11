@@ -8,7 +8,7 @@
 1. [Постановка задачи](https://github.com/wndrws/bank-vault/wiki#%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8) 
 2. [Варианты использования](https://github.com/wndrws/bank-vault/wiki/Usecases) 
 3. [Моделирование](https://github.com/wndrws/bank-vault/wiki/Classes) 
-4. Слой бизнес-логики 
+4. [Слой бизнес-логики](https://github.com/wndrws/bank-vault/wiki/Domain-Layer)
 5. Слой источников данных 
 6. Сервисный слой 
 7. Слой представления 
