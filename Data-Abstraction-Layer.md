@@ -1,3 +1,3 @@
-Слой хранения реализован (в ветке Persistence)[https://github.com/wndrws/bank-vault/tree/Persistence], пакет (kspt.bank.dao)[https://github.com/wndrws/bank-vault/tree/Persistence/src/main/java/kspt/bank/dao] с использованием шаблона Преобразователь Данных (Data Mapper).
+Слой хранения реализован [в ветке Persistence](https://github.com/wndrws/bank-vault/tree/Persistence), пакет [kspt.bank.dao](https://github.com/wndrws/bank-vault/tree/Persistence/src/main/java/kspt/bank/dao) с использованием шаблона Преобразователь Данных (Data Mapper).
 
-Используемая СУБД – PostgreSQL 9.6.2, взаимодействие реализовано через JDBC-драйвер. Схема БД – (db_init.sql)[https://github.com/wndrws/bank-vault/blob/Persistence/src/main/resources/db_init.sql].
+Используемая СУБД – PostgreSQL 9.6.2, взаимодействие реализовано через JDBC-драйвер. Схема БД – [db_init.sql](https://github.com/wndrws/bank-vault/blob/Persistence/src/main/resources/db_init.sql).
