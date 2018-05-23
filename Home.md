@@ -10,9 +10,9 @@
 3. [Моделирование](https://github.com/wndrws/bank-vault/wiki/Classes) 
 4. [Слой бизнес-логики](https://github.com/wndrws/bank-vault/wiki/Domain-Layer)
 5. [Слой источников данных](https://github.com/wndrws/bank-vault/wiki/Data-Abstraction-Layer) 
-6. Сервисный слой 
-7. Слой представления 
-8. Интеграция 
+6. [Сервисный слой](https://github.com/wndrws/bank-vault/wiki/Services-and-Presentation)
+7. [Слой представления](https://github.com/wndrws/bank-vault/wiki/Services-and-Presentation)
+8. [Интеграция](https://github.com/wndrws/bank-vault/wiki/External-Integrations)
 9. Тестирование 
 10. Выводы
 
