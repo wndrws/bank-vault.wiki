@@ -1,3 +1,3 @@
-Сервисный слой реализован в пакете [kspt.bank.services](https://github.com/wndrws/bank-vault/tree/master/bank-vault-core/src/main/java/kspt/bank/services).
+**Сервисный слой** реализован в пакете [kspt.bank.services](https://github.com/wndrws/bank-vault/tree/master/bank-vault-core/src/main/java/kspt/bank/services).
 
-Слой представления вынесен в отдельный модуль [bank-vault-ui](https://github.com/wndrws/bank-vault/tree/master/bank-vault-ui) и реализован на языке Kotlin с использованием JavaFX-фреймворка TornadoFX для создания графического интерфейса программы. При реализации слоя представления использовался шаблон проектирования Model-View-Controller (MVC).
+**Слой представления** вынесен в отдельный модуль [bank-vault-ui](https://github.com/wndrws/bank-vault/tree/master/bank-vault-ui) и реализован на языке Kotlin с использованием JavaFX-фреймворка **TornadoFX** для создания графического интерфейса программы. При реализации слоя представления использовался шаблон проектирования __Model-View-Controller__ (MVC).
