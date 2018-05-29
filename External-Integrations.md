@@ -7,7 +7,7 @@ http://api.timezonedb.com/v2/get-time-zone?key=FH2D5XEBSYPA&format=json&fields=t
 ```
 * системой-приемником данных – реализация внешнего API с помощью встроенного HTTP-сервера (Tomcat):
   * реализовано в классе [WebServer](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/services/WebServer.java)
-  * сервер отвечает на GET-запросы на /apps, выводя список заявок с базовой информацией:
+  * сервер отвечает на GET-запросы на /apps, выводя список заявок с базовой информацией, например:
 ```
 [ { "id" : 3, "leaseholderName" : "John", "cellName" : "M021", "leasePeriodInDays" : 14, "status" : "APPROVED" } ]
 ```
