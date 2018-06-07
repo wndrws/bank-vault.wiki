@@ -75,3 +75,7 @@
 ![Можно изъять](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-get.png)
 
 ![Изъяли](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-got.png)
+
+![Проверка размера](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-prec-big.png)
+
+![Не влезает в ячейку](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-prec-big-err.png)
