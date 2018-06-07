@@ -21,3 +21,57 @@
 ![Сообщение об ошибки в серийном номере](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-reg-err.png)
 
 ![Исправление](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-reg-filled-corr.png)
+
+![Успешный вход](https://github.com/wndrws/bank-vault/blob/master/images/ui-main.png)
+
+### Подача заявки на получение ячейки
+
+![Выбор размера ячейки](https://github.com/wndrws/bank-vault/blob/master/images/ui-choose-cell.png)
+
+![Валидация полей](https://github.com/wndrws/bank-vault/blob/master/images/ui-choose-cell-err.png)
+
+![Выбор ячейки](https://github.com/wndrws/bank-vault/blob/master/images/ui-choose-cell-corr.png)
+
+![Созданная заявка](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-cell-chosen.png)
+
+![Оплатить пока нельзя](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-cell-chosen-dropdown.png)
+
+### Одобрение заявки менеджером
+
+![Одна заявка](https://github.com/wndrws/bank-vault/blob/master/images/ui-manager-1.png)
+
+![Добавление новых заявок](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-more.png)
+
+![Обновление у менеджера](https://github.com/wndrws/bank-vault/blob/master/images/ui-manager-2.png)
+
+![Заявка от другого пользователя](https://github.com/wndrws/bank-vault/blob/master/images/ui-manager-3.png)
+
+![Одобрение](https://github.com/wndrws/bank-vault/blob/master/images/ui-manager-approved.png)
+
+### Оплата аренды
+
+![Можно платить](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-can-pay.png)
+
+![Оплата](https://github.com/wndrws/bank-vault/blob/master/images/ui-pay.png)
+
+![Наличные](https://github.com/wndrws/bank-vault/blob/master/images/ui-pay-cash.png)
+
+![Успешная оплата](https://github.com/wndrws/bank-vault/blob/master/images/ui-paid.png)
+
+![Статус обновлен](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-paid.png)
+
+![Попытка не доплатить](https://github.com/wndrws/bank-vault/blob/master/images/ui-pay-card.png)
+
+![Оплата не прошла](https://github.com/wndrws/bank-vault/blob/master/images/ui-pay-err.png)
+
+![После исправления и повторной оплаты](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-paid-2.png)
+
+### Манипуляции с ценностями
+
+![Можно положить ценность](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-paid.png)
+
+![Положить ценность](https://github.com/wndrws/bank-vault/blob/master/images/ui-put.png)
+
+![Можно изъять](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-get.png)
+
+![Изъяли](https://github.com/wndrws/bank-vault/blob/master/images/ui-main-got.png)
