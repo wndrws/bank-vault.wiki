@@ -14,7 +14,7 @@
 7. [Слой представления](https://github.com/wndrws/bank-vault/wiki/Services-and-Presentation)
 8. [Интеграция](https://github.com/wndrws/bank-vault/wiki/External-Integrations)
 9. [Тестирование](https://github.com/wndrws/bank-vault/wiki/Presentation-layer) 
-10. Выводы
+10. [Выводы](https://github.com/wndrws/bank-vault/wiki/Results)
 
 ## Постановка задачи
 Система "Банковское хранилище" (Bank Vault) предназначена для автоматизации оказания услуг в сфере хранения ценностей в хранилище некоторого банка и предоставляет пользователям возможность аренды одной или нескольких ячеек (возможно разных размеров) и хранения в них ценностей.
