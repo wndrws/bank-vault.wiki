@@ -10,6 +10,7 @@
   - [LeasingControlInteractor](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/domain/LeasingControlInteractor.java) - "Истечение срока аренды ячейки"
 - в качестве хранилища ячеек используется класс [Vault](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/domain/Vault.java), реализованный как "Одиночка" (Singleton) с учётом потокобезопсности.
 - ряд вспомогательных классов ([PriceCalculator](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/domain/PriceCalculator.java), [ClientPassportValidator](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/domain/ClientPassportValidator.java), [LeasingController](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/domain/LeasingController.java) и др.) используются для реализации отдельных частей бизнес-логики, необходимых для работы приложения.
+- все перечисления вынесены в пакет [kspt.bank.enums](https://github.com/wndrws/bank-vault/tree/master/bank-vault-core/src/main/java/kspt/bank/enums).
 
 Для проверки корректности работы бизнес-логики было написано 76 **модульных тестов** (включая параметризованные) в пакете [kspt.bank.domain](https://github.com/wndrws/bank-vault/tree/master/bank-vault-core/src/test/java/kspt/bank/domain). Отчет по покрытию, сгенерированный IntelliJ IDEA:
 
