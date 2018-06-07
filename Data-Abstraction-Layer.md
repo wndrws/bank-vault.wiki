@@ -10,8 +10,9 @@
 - [DatabaseApplicationsRepository](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/dao/DatabaseApplicationsRepository.java) и [DatabaseClientsRepository](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/dao/DatabaseClientsRepository.java) - реализации паттерна "Хранилище" (Repository), использующие базу данных для хранения соответствующих сущностей.
 - [InMemoryApplicationsRepository](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/dao/InMemoryApplicationsRepository.java) и [InMemoryClientsRepository](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/java/kspt/bank/dao/InMemoryClientsRepository.java) - реализации паттерна "Хранилище" (Repository), не обеспечивающие персистентность (предназначены главным образом для тестирования).
 
-Используемая СУБД – PostgreSQL 9.6.2, взаимодействие реализовано через JDBC-драйвер. Схема БД – [db_init.sql](https://github.com/wndrws/bank-vault/blob/Persistence/src/main/resources/db_init.sql).
+Используемая СУБД – PostgreSQL 9.6.2, взаимодействие реализовано через JDBC-драйвер. Схема БД – [db_init.sql](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/main/resources/db_init.sql).
 
-Изменения, которые были внесены в [тесты бизнес-процессов](https://github.com/wndrws/bank-vault/tree/Persistence/src/test/java/kspt/bank/domain/bp):
+Изменения, которые были внесены в [тесты бизнес-процессов](https://github.com/wndrws/bank-vault/tree/master/bank-vault-core/src/test/java/kspt/bank/domain/bp) для работы с базой данных:
 - замена реализаций объектов-репозиториев (с InMemory* на Database*);
-- добавление родительского класса TestUsingDatabase для соединения с БД и управления транзакциями.
+- добавление родительского класса [TestUsingDatabase](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/test/java/kspt/bank/domain/bp/TestUsingDatabase.java) для соединения с БД и управления транзакциями (чтобы обеспечить независимость модульных тестов).
+Тесты классов, работающий непосредственно с базой данных, приведены в файле [DatabaseTest](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/test/java/kspt/bank/dao/DatabaseTest.java).
