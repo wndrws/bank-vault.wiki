@@ -13,7 +13,7 @@
 6. [Сервисный слой](https://github.com/wndrws/bank-vault/wiki/Services-and-Presentation)
 7. [Слой представления](https://github.com/wndrws/bank-vault/wiki/Services-and-Presentation)
 8. [Интеграция](https://github.com/wndrws/bank-vault/wiki/External-Integrations)
-9. Тестирование 
+9. [Тестирование](https://github.com/wndrws/bank-vault/wiki/Presentation-layer) 
 10. Выводы
 
 ## Постановка задачи
