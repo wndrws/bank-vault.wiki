@@ -15,7 +15,7 @@
 
 ![Coverage](https://github.com/wndrws/bank-vault/blob/master/images/domain_test_coverage.png)
 
-Тесты бизнес-процессов:
-1. [Заявка на получение банковской ячейки](https://github.com/wndrws/bank-vault/blob/master/src/test/java/kspt/bank/domain/bp/ApplyForCellTest.java)
-2. [Положить/изъять ценность в ячейку](https://github.com/wndrws/bank-vault/blob/master/src/test/java/kspt/bank/domain/bp/ManipulationTest.java)
-3. [Истечение срока аренды ячейки](https://github.com/wndrws/bank-vault/blob/master/src/test/java/kspt/bank/domain/bp/LeasingExpiryTest.java)
+Специальные тесты для бизнес-процессов собраны в пакете [kspt.bank.domain.bp](https://github.com/wndrws/bank-vault/tree/master/bank-vault-core/src/test/java/kspt/bank/domain/bp):
+1. [Заявка на получение банковской ячейки](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/test/java/kspt/bank/domain/bp/ApplyForCellTest.java)
+2. [Положить/изъять ценность в ячейку](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/test/java/kspt/bank/domain/bp/ManipulationTest.java)
+3. [Истечение срока аренды ячейки](https://github.com/wndrws/bank-vault/blob/master/bank-vault-core/src/test/java/kspt/bank/domain/bp/LeasingExpiryTest.java)
