@@ -6,6 +6,18 @@
 
 ### Вход в приложение
 
-![](https://github.com/wndrws/bank-vault/blob/master/images/ui-login.png)
+![Начальный экран](https://github.com/wndrws/bank-vault/blob/master/images/ui-login.png)
 
-![](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-req.png)
+![Валидация полей](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-req.png)
+
+![Попытка войти без регистрации и смс](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-not-reg.png)
+
+![Регистрация](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-reg.png)
+
+![Календарь](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-reg-calendar.png)
+
+![Серийный номер неверный](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-reg-filled.png)
+
+![Сообщение об ошибки в серийном номере](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-reg-err.png)
+
+![Исправление](https://github.com/wndrws/bank-vault/blob/master/images/ui-login-reg-filled-corr.png)
